@@ -18,7 +18,8 @@ const listingRouter = require("./routes/listing.js");
 const userRouter = require("./routes/user.js");
 const Listing = require("./models/listing.js");
 
-const MONGO_URL = "mongodb://127.0.0.1:27017/confess";
+require('dotenv').config();
+const MONGO_URL = process.env.MONGODB_URL;
 
 main()
   .then(() => {
