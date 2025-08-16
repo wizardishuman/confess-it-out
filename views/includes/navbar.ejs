@@ -1,0 +1,42 @@
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/listings">
+      <img class="love-logo" src="/images/all confessions.png" alt="love image"
+    /></a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavAltMarkup"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link" href="/listings"> Home </a>
+        <a class="nav-link" href="/about"> About me  </a>
+        
+        <a class="nav-link" href="/privacy"> Privacy</a>
+        
+        <a class="nav-link " href="/listings/new">Post Your Feelings</a>
+      </div>
+      <div class="dropdown ms-auto ">
+        <button class=" button-17" role="button" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          
+          <span class="navbar-toggler-icon"></span>
+          <div class="user-icon"><i class="fa fa-user "></i></div>
+          <br>
+          
+        </button>
+        <div class="dropdown-menu " aria-labelledby="dropdownMenuButton">
+          <% if(!currUser) { %>
+            <a class="dropdown-item button-17 " href="/signup">Signup</a>
+          <a class="dropdown-item button-17" href="/login">Login</a>
+          <% } %>
+          <% if(currUser) { %>
+          <a class="dropdown-item button-17" href="/logout">Logout   <i class="fa-solid fa-right-from-bracket"></i></a>
+          <% } %>
+        </div>
+    </div>
+  </div>
+</nav>

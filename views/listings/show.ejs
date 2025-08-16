@@ -1,0 +1,48 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+  <div class="row">
+    <div class="new-form"></div>
+    <div class="col-8 offset-2">
+      <h3>Confession For <%= listing.title %></h3>
+    </div>
+    <div class="card col-6 offset-2">
+      <img
+        class="card-img-top show-img"
+        src="/images/love-letter.png"
+        alt="love-letter png"
+      />
+      <div card-body>
+        <p class="card-text">
+          <p class="d-inline-flex offset-3">
+            <b >Open Letter  ==></b>
+            <a class="btn " data-bs-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample">
+              
+              <img class="wow-img" src="/images/key.png" alt="">
+            </a>
+            
+          </p>
+          <div class="collapse" id="collapseExample">
+            <div class="card card-body">
+              <b>Crush Name: <%= listing.title %></b>
+                <b>How I Feel :</b><i><%= listing.description %></i>
+                <br>
+                <b>I am an <%= listing.year %> year student of 
+                  <%= listing.branch %></b>
+                  
+            </div>
+          </div>
+        </p>
+      </div>
+    </div>  
+    <% if (currUser && currUser._id && listing.owner && listing.owner._id && currUser._id.equals(listing.owner._id)|| currUser.isAdmin) { %>
+
+    <form method="POST" action="/listings/<%= listing._id %>?_method=DELETE">
+      <button class="col-2 button-84 offset-4">Delete</button>
+    </form>
+    <% } %>
+  </div>
+
+</body>
+<script>
+  
+</script>

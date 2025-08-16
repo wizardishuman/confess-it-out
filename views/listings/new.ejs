@@ -1,0 +1,91 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+  <div class="row">
+    <div class="col-8 offset-2 new-form">
+      <div class="new-form"></div>
+      <img
+        id="cute"
+        src="/images/vecteezy_3d-cute-girl-character-in-love_35976076.png"
+        alt=""
+      />
+      <h3>Share Your Feelings To Your Crush</h3>
+      <form
+        action="/listings"
+        method="post"
+        novalidate
+        class="needs-validation"
+      >
+        <div class="mb-3">
+          <label for="title" class="form-lable">Enter Your Crush's Name </label>
+          <input
+            type="text"
+            name="listing[title]"
+            class="form-control"
+            required
+          />
+          <div class="valid-feedback">Acha naam hai</div>
+          <div class="invalid-feedback">Uska naam to batana padega bhai !!</div>
+        </div>
+        <br />
+        <div class="mb-3">
+          <label for="description" class="form-lable">
+            Describe about her/him and what you feel
+          </label>
+
+          <textarea
+            type="text"
+            name="listing[description]"
+            class="form-control"
+            required
+          ></textarea>
+          <div class="valid-feedback">Itna pyar karte ho usse ?? Great</div>
+          <div class="invalid-feedback">
+            Fellings kon batayega ??don't think log kya sochenge , bas bolde yar
+          </div>
+        </div>
+        <br />
+        <div class="mb-3">
+          <label for="year" class="form-lable">
+            Ap konse year me padte ho ?
+          </label>
+          <input
+            type="number"
+            name="listing[year]"
+            placeholder="1st/2nd/3rd/4th"
+            class="form-control"
+            required
+          />
+          <div class="valid-feedback">Thik hai 😊</div>
+          <div class="invalid-feedback">Berozgar ho ya YD lagi hai? 💩</div>
+        </div>
+        <br />
+        <div class="mb-3">
+          <label for="branch" class="form-lable"> Brach ?</label>
+          <input
+            type="text"
+            name="listing[branch]"
+            placeholder="ex: CS , IT ,AIDS"
+            class="form-control"
+            required
+          />
+          <div class="valid-feedback">OK</div>
+          <div class="invalid-feedback">❓</div>
+        </div>
+
+        <br />
+        <button class="button-29">POST</button>
+      </form>
+      <br /><br /><br />
+      <img class="love-logo" src="/images/lock.png" alt="" />
+      <p><b>Confess anonymously </b></p>
+      <p>
+        <img class="love-logo" src="/images/alert.png" alt="alert" /><b
+          >Enter valid valid Confession , we are really sorry if someone break
+          your heart but please do not use any abusive words you can post your
+          pure feelings here first Our Admins will verify the confession then it
+          uploaded to website
+        </b>
+      </p>
+    </div>
+  </div>
+</body>

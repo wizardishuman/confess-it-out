@@ -1,0 +1,25 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+  <h3 class="tag">
+    <img class="Allconfessions" src="/images/chatting.png" alt="" />All
+    confessions
+  </h3>
+  <div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1">
+    <% const reversedListings = [...allListings].reverse(); %> <% for(let
+    listing of reversedListings){ %>
+    <a href="/listings/<%= listing._id %>" class="listing-link">
+      <div class="card col">
+        <div class="card-body">
+          <h6 class="card-title text-body-tertiary">
+            Someone in college share their feelings for
+          </h6>
+          <h6 class="card-subtitle mb-2"><%= listing.title %></h6>
+          <p class="card-text">
+            Posted by someone from <%= listing.year %> year
+          </p>
+        </div>
+      </div>
+    </a>
+    <% } %>
+  </div>
+</body>
